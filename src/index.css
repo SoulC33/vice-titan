@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #0e1018;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: "Oxanium", "Plus Jakarta Sans", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-area-hud {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+}
+
+.safe-area-title {
+  padding-top: max(1.25rem, env(safe-area-inset-top));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+  padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+}
+
+@media (min-width: 768px) {
+  .safe-area-title {
+    padding-top: max(2.5rem, env(safe-area-inset-top));
+    padding-right: max(3rem, env(safe-area-inset-right));
+    padding-bottom: max(2.5rem, env(safe-area-inset-bottom));
+    padding-left: max(3rem, env(safe-area-inset-left));
+  }
+}
+
+@utility safe-top-inset {
+  top: max(0.75rem, env(safe-area-inset-top));
+}
+
+@utility safe-left-inset {
+  left: max(0.75rem, env(safe-area-inset-left));
+}
+
+@utility safe-right-inset {
+  right: max(0.75rem, env(safe-area-inset-right));
+}
+
+@utility safe-bottom-inset {
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Custom touch-friendly range slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+  width: 16px;
+  height: 16px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-height: 520px) {
+  .title-hero-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

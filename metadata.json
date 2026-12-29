@@ -1,0 +1,6 @@
+{
+  "name": "Vice Titan",
+  "description": "3D open-world superhero sandbox set in a golden-hour coastal city with flight, heat vision, destructible buildings, traffic, ocean physics, and a wanted system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
